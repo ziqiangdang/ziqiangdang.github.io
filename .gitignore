@@ -1,0 +1,6 @@
+research/
+verification/
+node_modules/
+*.tar.gz
+*.tgz
+.openai/*.local.*

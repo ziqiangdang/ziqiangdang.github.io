@@ -1,0 +1,12 @@
+{
+  "name": "ziqiang-dang-homepage",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Ziqiang Dang's static academic homepage",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/serve.mjs",
+    "start": "node scripts/serve.mjs"
+  }
+}
