@@ -5,7 +5,7 @@ export const profile = {
   chineseName: '党自强',
   email: 'ZiqDangQaO@gmail.com',
   scholar: 'https://scholar.google.com/citations?user=SsN-risAAAAJ&hl=en',
-  interests: ['3D / 4D Reconstruction', 'World Models', 'Interactive Video Generation'],
+  interests: ['GUI Agent', 'MLLM', '3D Vision', 'Computer Graphics', 'AIGC'],
   biography: [
     `I am pursuing a Ph.D. in my third year at Zhejiang University’s State Key Laboratory of CAD&CG. Within the <a href="https://github.com/zju3dv">ZJU3DV group</a>, my advisor is <a href="https://zhpcui.github.io/">Prof. Zhaopeng Cui</a>. Alongside my doctoral studies, I conduct research at Tencent’s LightSpeed Studios through its Project Up Program, collaborating with <a href="https://chenweikai.github.io/">Dr. Weikai Chen</a>. I completed my undergraduate studies at Southeast University between September 2019 and June 2023.`,
     `My work explores reconstructing 3D environments for simulation, animating physical behavior, and generating content with 3D control. I welcome opportunities to collaborate—please get in touch!`
@@ -14,7 +14,7 @@ export const profile = {
 
 export const papers = [
   {
-    id: 'm2-miner', year: 2026, venue: 'ICLR', ccf: 'Not listed', core: 'A*',
+    id: 'm2-miner', year: 2026, venue: 'ICLR', ccf: 'A', core: 'A*',
     title: 'M²-Miner: Multi-Agent Enhanced MCTS for Mobile GUI Agent Data Mining',
     authors: 'Rui Lv*, Juncheng Mo*, Tianyi Chu, Chen Rao, Hongyi Jing, Jiajie Teng, Jiafu Chen, Shiqi Zhang, Liangzi Ding, Shuo Fang, Huaizhong Lin, Ziqiang Dang†, Chenguang Ma†, Lei Zhao†',
     image: 'm2-miner.webp', imageAlt: 'M²-Miner framework with collaborative agents and intent recycling',
@@ -44,7 +44,7 @@ export const papers = [
     scholarId: 'zYLM7Y9cAGgC'
   },
   {
-    id: 'cdvit', year: 2025, venue: 'WACV', ccf: 'Not listed', core: 'A',
+    id: 'cdvit', year: 2025, venue: 'WACV', ccf: null, core: 'A',
     title: 'Cascaded Dual Vision Transformer for Accurate Facial Landmark Detection',
     authors: 'Ziqiang Dang*, Jianfang Li*, Lin Liu',
     image: 'cdvit.webp', imageAlt: 'Facial landmark detection examples from the Cascaded Dual Vision Transformer paper',
@@ -54,7 +54,7 @@ export const papers = [
     scholarId: 'd1gkVwhDpl0C'
   },
   {
-    id: 'texpro', year: 2025, venue: 'CVMJ', ccf: 'C', core: 'N/A',
+    id: 'texpro', year: 2025, venue: 'CVMJ', ccf: 'B', core: 'N/A',
     title: 'TexPro: Text-guided PBR Texturing with Procedural Material Modeling',
     authors: 'Ziqiang Dang*, Wenqi Dong*, Zesong Yang, Bangbang Yang, Liang Li, Yuewen Ma, Zhaopeng Cui',
     image: 'texpro.webp', imageAlt: 'TexPro text-guided material generation and relighting examples',
@@ -64,7 +64,7 @@ export const papers = [
     scholarId: '9yKSN-GCB0IC'
   },
   {
-    id: 'g2s-indoor', year: 2025, venue: 'PRCV', ccf: 'C', core: 'Not listed',
+    id: 'g2s-indoor', year: 2025, venue: 'PRCV', ccf: 'C', core: null,
     title: 'G²S-Indoor: Towards Generalizable Gaussian Splatting for Indoor Scene Reconstruction',
     authors: 'Ru Zhang, Jiarui Hu, Zesong Yang, Ziqiang Dang, Liyuan Cui, Zhaopeng Cui',
     image: 'g2s-indoor.svg', imageAlt: 'Conceptual illustration of an indoor scene represented by 3D Gaussians',
@@ -91,7 +91,7 @@ export const experiences = [
   {organization:'Tongyi Lab, Alibaba Group',role:'Research Intern',advisor:'Jianfang Li',date:'Aug. 2024 – Feb. 2025',logo:'alibaba.svg',logoClass:'alibaba'},
   {organization:'Baidu',role:'Algorithm Engineer',date:'Apr. 2024 – Jul. 2024',logo:'baidu.png',logoClass:'baidu'},
   {organization:'OPPO',role:'Research Intern',advisor:'Lei Wang',date:'May 2023 – Aug. 2023',logo:'oppo.svg',logoClass:'oppo'},
-  {organization:'Zhejiang University',role:'Master’s Student · State Key Laboratory of CAD&CG',advisor:'Prof. Zhaopeng Cui',advisorUrl:'https://zhpcui.github.io/',date:'Sep. 2022 – Mar. 2025',logo:'zju.png',logoClass:'university'},
+  {organization:'Zhejiang University',role:'Master’s Student · State Key Laboratory of CAD&CG',advisor:'Prof. Zhaopeng Cui',advisorUrl:'https://zhpcui.github.io/',date:'Sep. 2022 – Jun. 2025',logo:'zju.png',logoClass:'university'},
   {organization:'Wuhan University',role:'Undergraduate Student · School of Computer Science',date:'Aug. 2018 – Jun. 2022',logo:'whu.png',logoClass:'whu'}
 ];
 
