@@ -18,7 +18,7 @@ export const papers = [
     title: 'M²-Miner: Multi-Agent Enhanced MCTS for Mobile GUI Agent Data Mining',
     authors: 'Rui Lv*, Juncheng Mo*, Tianyi Chu, Chen Rao, Hongyi Jing, Jiajie Teng, Jiafu Chen, Shiqi Zhang, Liangzi Ding, Shuo Fang, Huaizhong Lin, Ziqiang Dang†, Chenguang Ma†, Lei Zhao†',
     image: 'm2-miner.webp', imageAlt: 'M²-Miner framework with collaborative agents and intent recycling',
-    keywords: ['GUI Agents', 'Multi-Agent Learning', 'Data Mining'],
+    keywords: ['GUI Agents', 'Data Production', 'Multi-Agent System'],
     abstract: 'M²-Miner automatically gathers mobile GUI training trajectories using Monte Carlo Tree Search. Three specialized agents guide exploration, prioritize actions, and assess outcomes. Intent recycling increases the diversity of collected tasks, while progressive training improves the mining process and the resulting GUI agents.',
     links: {Project: 'https://larry225.github.io/M2-Miner/', Paper: 'https://arxiv.org/abs/2602.05429', Code: 'https://github.com/ant-research/M2-Miner'},
     scholarId: 'eQOLeE2rZwMC'
@@ -28,7 +28,7 @@ export const papers = [
     title: 'SemTalk: Holistic Co-speech Motion Generation with Frame-level Semantic Emphasis',
     authors: 'Xiangyue Zhang*, Jianfang Li*, Jiaxu Zhang, Ziqiang Dang, Jianqiang Ren, Liefeng Bo, Zhigang Tu',
     image: 'semtalk.webp', imageAlt: 'SemTalk examples showing gestures synchronized with speech semantics',
-    keywords: ['Co-speech Motion', 'Semantic Emphasis', 'Human Animation'],
+    keywords: ['Co-speech Motion', 'Motion Generation', 'VQ-VAE'],
     abstract: 'SemTalk treats speech rhythm and semantic emphasis as complementary sources of human motion. It learns a steady rhythmic foundation and sparse gestures associated with meaning, then combines them using a frame-level semantic score to produce expressive, coordinated motion.',
     links: {Project: 'https://xiangyue-zhang.github.io/SemTalk/', Paper: 'https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_SemTalk_Holistic_Co-speech_Motion_Generation_with_Frame-level_Semantic_Emphasis_ICCV_2025_paper.html', Code: 'https://github.com/Xiangyue-Zhang/SemTalk'},
     scholarId: 'qjMakFHDy7sC'
@@ -48,17 +48,17 @@ export const papers = [
     title: 'Cascaded Dual Vision Transformer for Accurate Facial Landmark Detection',
     authors: 'Ziqiang Dang*, Jianfang Li*, Lin Liu',
     image: 'cdvit.png', imageAlt: 'Cascaded Dual Vision Transformer architecture with long skip connections and spatial-split and channel-split attention',
-    keywords: ['Facial Landmarks', 'Vision Transformers', 'Geometric Modeling'],
+    keywords: ['Facial Landmarks', 'Vision Transformers'],
     abstract: 'This facial landmark detector combines spatial attention with channel attention to capture the geometric relationships between facial points. Long skip connections deliver low-level image information to successive prediction blocks, improving localization across the WFLW, COFW, and 300W benchmarks.',
     links: {Paper: 'https://openaccess.thecvf.com/content/WACV2025/html/Dang_Cascaded_Dual_Vision_Transformer_for_Accurate_Facial_Landmark_Detection_WACV_2025_paper.html', arXiv: 'https://arxiv.org/abs/2411.07167'},
     scholarId: 'd1gkVwhDpl0C'
   },
   {
-    id: 'texpro', year: 2025, venue: 'CVMJ', ccf: 'B', core: 'N/A',
+    id: 'texpro', year: 2025, venue: 'CVMJ', ccf: 'B', core: null,
     title: 'TexPro: Text-guided PBR Texturing with Procedural Material Modeling',
     authors: 'Ziqiang Dang*, Wenqi Dong*, Zesong Yang, Bangbang Yang, Liang Li, Yuewen Ma, Zhaopeng Cui',
     image: 'texpro.webp', imageAlt: 'TexPro text-guided material generation and relighting examples',
-    keywords: ['Text-to-3D', 'PBR Materials', 'Procedural Modeling'],
+    keywords: ['Text-to-3D', 'PBR Materials', 'Procedural Modeling', 'AIGC'],
     abstract: 'TexPro turns text descriptions into physically based materials for existing 3D meshes. It combines generated reference views, differentiable procedural materials, and material reasoning to create editable texture maps that respond to changes in lighting.',
     links: {Paper: 'https://www.sciopen.com/article/10.26599/CVM.2025.9450489', arXiv: 'https://arxiv.org/abs/2410.15891'},
     scholarId: '9yKSN-GCB0IC'

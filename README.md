@@ -48,11 +48,11 @@ node scripts/serve.mjs
 | SemTalk / ICCV | 2025 | A* | A |
 | GaussianUpdate / ICCV | 2025 | A* | A |
 | Cascaded Dual Vision Transformer / WACV | 2025 | A | — |
-| TexPro / Computational Visual Media (CVMJ) | 2025 | N/A（期刊不适用会议排名） | B |
+| TexPro / Computational Visual Media (CVMJ) | 2025 | — | B |
 | G²S-Indoor / PRCV | 2025 | — | C |
 | MoManifold / BMVC | 2024 | A | C |
 
-`—` 表示按要求不显示该标签；`N/A` 表示该排名体系不适用。下方链接保留为先前版本的资料来源。
+`—` 表示按要求不显示该标签。下方链接保留为先前版本的资料来源。
 
 - [用户的 Google Scholar](https://scholar.google.com/citations?user=SsN-risAAAAJ&hl=en)
 - [CCF 人工智能目录](https://www.ccf.org.cn/Academic_Evaluation/AI/)
