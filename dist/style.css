@@ -57,6 +57,7 @@ h2{font-size:1.45rem;font-weight:400;letter-spacing:-.2px;line-height:1.4;margin
 .publication h3 a:hover{color:var(--accent)}
 .authors{font-size:.875rem;color:var(--muted);line-height:1.7;margin:0 0 8px}
 .authors strong{color:var(--ink);font-weight:700}
+.author-mark{font-size:.75em;line-height:0;vertical-align:super;margin-left:1px}
 .keywords{display:flex;flex-wrap:wrap;gap:5px;list-style:none;padding:0;margin:8px 0 11px}
 .keywords li{font-size:.8125rem;line-height:1.6;background:var(--tag-bg);border:1px solid var(--tag-line);border-radius:4px;color:var(--tag-ink);padding:1px 7px}
 .paper-actions{position:relative;display:flex;align-items:start;gap:6px;flex-wrap:wrap}

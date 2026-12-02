@@ -3,7 +3,13 @@ import {profile, papers, experiences, awards} from '../site-data.mjs';
 
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const ext=(url,label,cls='')=>`<a ${cls?`class="${cls}" `:''}href="${esc(url)}" target="_blank" rel="noopener noreferrer">${label}</a>`;
-const author=s=>esc(s).replace(/Ziqiang Dang(\*|†)?/g,'<strong>Ziqiang Dang$1</strong>');
+const author=s=>s.split(',').map(entry=>{
+  const text=entry.trim();
+  const markers=text.match(/[*†]+$/)?.[0]||'';
+  const name=text.slice(0,text.length-markers.length);
+  const label=name==='Ziqiang Dang'?`<strong>${esc(name)}</strong>`:esc(name);
+  return label+[...markers].map(mark=>`<sup class="author-mark" title="${mark==='*'?'Equal contribution':'Corresponding author'}">${mark}</sup>`).join('');
+}).join(', ');
 const icons={
  mail:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/>',
  scholar:'<path d="m2 9 10-7 10 7-10 7z"/><path d="M6 12v6c4 3 8 3 12 0v-6M22 9v8"/>',

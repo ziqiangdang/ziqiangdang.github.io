@@ -36,7 +36,7 @@ node scripts/serve.mjs
 - 头像使用 ZD 字母占位，没有使用参考主页作者的照片。后续可替换 `scripts/build.mjs` 中 `.portrait` 为自己的图片。
 - 邮箱来自 M²-Miner 作者项目页及论文中的公开通讯信息。
 - Qilin Investment 是“启林投资”的暂用英文译名，文字标志不是该机构的官方 logo。
-- WACV 2025、PRCV 2025 和 BMVC 2024 的缩略图使用用户提供的图片；其余论文图片来自论文或作者项目页。
+- ICLR 2026、WACV 2025、PRCV 2025 和 BMVC 2024 的缩略图使用用户提供的图片；其余论文图片来自论文或作者项目页。
 
 ## 论文和排名来源
 
@@ -65,6 +65,24 @@ BMVC 的标签顺序为 CORE A、TH-CPL B、CCF C；CVMJ 的标签顺序为 CCF 
 - [BMVC](https://portal.core.edu.au/conf-ranks/296/)
 
 每篇论文的标题、Paper、arXiv 和 Project 链接都指向其论文或作者页面，原始链接也保存在 `site-data.mjs`。
+
+## 论文内容核对（2026-12-03）
+
+逐篇核对了正式标题、作者姓名与顺序、共同一作、通讯作者和摘要。作者姓名与顺序没有发现错误；TexPro 的标题大小写已与正式期刊版一致。原来遗漏的 6 篇通讯作者已补齐，统一使用上标 `†`；共同一作使用上标 `*`，并保留原有说明。ICLR 原本的 3 位通讯作者保持不变。
+
+| 论文 | 核对来源 | 共同一作 | 通讯作者 |
+| --- | --- | --- | --- |
+| M²-Miner | [ICLR 2026 正式论文首页和脚注](https://proceedings.iclr.cc/paper_files/paper/2026/file/0a6059857ae5c82ea9726ee9282a7145-Paper-Conference.pdf) | Rui Lv、Juncheng Mo | Ziqiang Dang、Chenguang Ma、Lei Zhao |
+| SemTalk | [ICCV 2025 正式论文首页和脚注](https://openaccess.thecvf.com/content/ICCV2025/papers/Zhang_SemTalk_Holistic_Co-speech_Motion_Generation_with_Frame-level_Semantic_Emphasis_ICCV_2025_paper.pdf) | Xiangyue Zhang、Jianfang Li | Zhigang Tu |
+| GaussianUpdate | [ICCV 2025 正式论文首页和脚注](https://openaccess.thecvf.com/content/ICCV2025/papers/Zeng_GaussianUpdate_Continual_3D_Gaussian_Splatting_Update_for_Changing_Environments_ICCV_2025_paper.pdf) | Lin Zeng、Boming Zhao | Zhaopeng Cui |
+| Cascaded Dual Vision Transformer | [WACV 2025 正式论文首页和脚注](https://openaccess.thecvf.com/content/WACV2025/papers/Dang_Cascaded_Dual_Vision_Transformer_for_Accurate_Facial_Landmark_Detection_WACV_2025_paper.pdf) | Ziqiang Dang、Jianfang Li | Jianfang Li |
+| TexPro | [CVMJ 正式期刊 PDF](https://www.sciopen.com/local/article_pdf/10.26599/CVM.2025.9450489.pdf)及[出版社页面](https://www.sciopen.com/article/10.26599/CVM.2025.9450489) | Ziqiang Dang、Wenqi Dong | Zhaopeng Cui |
+| G²S-Indoor | [Springer 正式章节页面：标题、作者、摘要及 Corresponding author](https://link.springer.com/chapter/10.1007/978-981-95-5737-0_28) | 出版社公开页面未注明共同一作，不添加 | Zhaopeng Cui |
+| MoManifold | [BMVC 2024 正式论文首页和脚注](https://bmva-archive.org.uk/bmvc/2024/papers/Paper_108/paper.pdf) | Ziqiang Dang、Tianxing Fan | Zhaopeng Cui |
+
+摘要保留精简英文概述，不冒充逐字原文。此次按正式摘要校准了研究问题、关键方法和实验结论，并去掉项目主页介绍、访问引导及代码发布宣传。尤其补充了 SemTalk 的粗到细交叉注意力与节奏一致性、G²S-Indoor 的误差驱动体素细分和递归融合，以及 TexPro 的视图对齐与材料分类匹配。
+
+核对范围：前 5 篇及 MoManifold 使用正式 PDF；G²S-Indoor 的正文 PDF 需要订阅，相关信息依据出版社公开提供的完整摘要、作者名单和通讯作者栏核验。PRCV 2025 为会议年份，出版社的章节上线时间为 2026 年，页面保留会议年份。
 
 ## 部署
 
