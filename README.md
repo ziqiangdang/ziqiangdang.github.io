@@ -40,7 +40,7 @@ node scripts/serve.mjs
 
 ## 论文和排名来源
 
-最后更新：2026-12-02。以下为按用户修订要求显示的排名标签，CORE 在前，CCF 在后；空白标签不生成。ICLR 的 CCF A 与 CVMJ 的 CCF B 按本次用户提供的信息更新，不将该次修订描述为重新核对官方目录。
+最后更新：2026-12-03。以下为按用户修订要求显示的排名标签，CORE 在前，CCF 在后；空白标签不生成。ICLR 的 CCF A 与 CVMJ 的 CCF B 按用户提供的信息更新，不将该次修订描述为重新核对官方目录。
 
 | 论文/出处 | 年份 | CORE | CCF |
 | --- | --- | --- | --- |
@@ -51,6 +51,8 @@ node scripts/serve.mjs
 | TexPro / Computational Visual Media (CVMJ) | 2025 | — | B |
 | G²S-Indoor / PRCV | 2025 | — | C |
 | MoManifold / BMVC | 2024 | A | C |
+
+BMVC 的标签顺序为 CORE A、TH-CPL B、CCF C；CVMJ 的标签顺序为 CCF B、SCI Q1。新增标签按用户提供的信息显示。
 
 `—` 表示按要求不显示该标签。下方链接保留为先前版本的资料来源。
 

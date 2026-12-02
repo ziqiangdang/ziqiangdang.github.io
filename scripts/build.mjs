@@ -16,7 +16,7 @@ const rank=(system,value)=>value?`<span class="rank ${value==='A*'||value==='A'?
 const article=p=>`<article class="publication" id="pub-${p.id}">
   <a class="publication__media" href="${esc(p.links.Paper)}" target="_blank" rel="noopener noreferrer" aria-label="Read ${esc(p.title)}"><img src="assets/papers/${p.image}" alt="${esc(p.imageAlt)}" width="600" height="360" loading="lazy"></a>
   <div class="publication__body">
-    <div class="publication__meta"><span class="venue">${p.venue} ${p.year}</span>${rank('CORE',p.core)}${rank('CCF',p.ccf)}</div>
+    <div class="publication__meta"><span class="venue">${p.venue} ${p.year}</span>${rank('CORE',p.core)}${rank('TH-CPL',p.thcpl)}${rank('CCF',p.ccf)}${rank('SCI',p.sci)}</div>
     <h3>${ext(p.links.Paper,esc(p.title))}</h3>
     <p class="authors">${author(p.authors)}</p>
     <ul class="keywords" aria-label="Paper topics">${p.keywords.map(k=>`<li>${esc(k)}</li>`).join('')}</ul>

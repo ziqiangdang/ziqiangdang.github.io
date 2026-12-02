@@ -54,7 +54,7 @@ export const papers = [
     scholarId: 'd1gkVwhDpl0C'
   },
   {
-    id: 'texpro', year: 2025, venue: 'CVMJ', ccf: 'B', core: null,
+    id: 'texpro', year: 2025, venue: 'CVMJ', ccf: 'B', core: null, sci: 'Q1',
     title: 'TexPro: Text-guided PBR Texturing with Procedural Material Modeling',
     authors: 'Ziqiang Dang*, Wenqi Dong*, Zesong Yang, Bangbang Yang, Liang Li, Yuewen Ma, Zhaopeng Cui',
     image: 'texpro.webp', imageAlt: 'TexPro text-guided material generation and relighting examples',
@@ -74,7 +74,7 @@ export const papers = [
     scholarId: 'YsMSGLbcyi4C'
   },
   {
-    id: 'momanifold', year: 2024, venue: 'BMVC', ccf: 'C', core: 'A',
+    id: 'momanifold', year: 2024, venue: 'BMVC', ccf: 'C', core: 'A', thcpl: 'B',
     title: 'MoManifold: Learning to Measure 3D Human Motion via Decoupled Joint Acceleration Manifolds',
     authors: 'Ziqiang Dang*, Tianxing Fan*, Boming Zhao, Xujie Shen, Lei Wang, Guofeng Zhang, Zhaopeng Cui',
     image: 'momanifold.png', imageAlt: 'MoManifold human motion sequence with reconstructed mesh overlays and close-up comparisons of leg poses',
