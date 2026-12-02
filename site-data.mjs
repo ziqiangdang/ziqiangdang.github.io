@@ -77,7 +77,7 @@ export const papers = [
     id: 'momanifold', year: 2024, venue: 'BMVC', ccf: 'C', core: 'A',
     title: 'MoManifold: Learning to Measure 3D Human Motion via Decoupled Joint Acceleration Manifolds',
     authors: 'Ziqiang Dang*, Tianxing Fan*, Boming Zhao, Xujie Shen, Lei Wang, Guofeng Zhang, Zhaopeng Cui',
-    image: 'momanifold.webp', imageAlt: 'MoManifold evaluation of 3D human motion plausibility',
+    image: 'momanifold.png', imageAlt: 'MoManifold human motion sequence with reconstructed mesh overlays and close-up comparisons of leg poses',
     keywords: ['3D Human Motion', 'Motion Priors', 'Neural Distance Fields'],
     abstract: 'MoManifold learns a continuous measure of human motion plausibility from joint acceleration. Its neural distance fields provide an optimization signal for cleaning motion capture, recovering partially observed movements, reducing jitter, and refining motion transitions.',
     links: {Paper: 'https://bmvc2024.org/proceedings/108/', arXiv: 'https://arxiv.org/abs/2409.00736'},
