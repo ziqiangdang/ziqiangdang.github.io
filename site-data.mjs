@@ -20,7 +20,7 @@ export const papers = [
     image: 'm2-miner.webp', imageAlt: 'M²-Miner framework with collaborative agents and intent recycling',
     keywords: ['GUI Agents', 'Data Production', 'Multi-Agent System'],
     abstract: 'M²-Miner automatically gathers mobile GUI training trajectories using Monte Carlo Tree Search. Three specialized agents guide exploration, prioritize actions, and assess outcomes. Intent recycling increases the diversity of collected tasks, while progressive training improves the mining process and the resulting GUI agents.',
-    links: {Project: 'https://larry225.github.io/M2-Miner/', Paper: 'https://arxiv.org/abs/2602.05429', Code: 'https://github.com/ant-research/M2-Miner'},
+    links: {Project: 'https://larry225.github.io/M2-Miner/', Paper: 'https://proceedings.iclr.cc/paper_files/paper/2026/file/0a6059857ae5c82ea9726ee9282a7145-Paper-Conference.pdf', Code: 'https://github.com/ant-research/M2-Miner'},
     scholarId: 'eQOLeE2rZwMC'
   },
   {
@@ -40,7 +40,7 @@ export const papers = [
     image: 'gaussianupdate.webp', imageAlt: 'GaussianUpdate reconstruction of a scene as objects change over time',
     keywords: ['3D Gaussian Splatting', 'Continual Learning', 'Dynamic Scenes'],
     abstract: 'GaussianUpdate maintains a Gaussian scene representation as its environment changes. A staged update process separates different scene changes, while visibility-aware continual learning and generative replay preserve earlier observations without retaining their original images.',
-    links: {Project: 'https://zju3dv.github.io/GaussianUpdate/', Paper: 'https://arxiv.org/abs/2508.08867'},
+    links: {Project: 'https://zju3dv.github.io/GaussianUpdate/', Paper: 'https://openaccess.thecvf.com/content/ICCV2025/papers/Zeng_GaussianUpdate_Continual_3D_Gaussian_Splatting_Update_for_Changing_Environments_ICCV_2025_paper.pdf'},
     scholarId: 'zYLM7Y9cAGgC'
   },
   {
@@ -50,7 +50,7 @@ export const papers = [
     image: 'cdvit.png', imageAlt: 'Cascaded Dual Vision Transformer architecture with long skip connections and spatial-split and channel-split attention',
     keywords: ['Facial Landmarks', 'Vision Transformers'],
     abstract: 'This facial landmark detector combines spatial attention with channel attention to capture the geometric relationships between facial points. Long skip connections deliver low-level image information to successive prediction blocks, improving localization across the WFLW, COFW, and 300W benchmarks.',
-    links: {Paper: 'https://openaccess.thecvf.com/content/WACV2025/html/Dang_Cascaded_Dual_Vision_Transformer_for_Accurate_Facial_Landmark_Detection_WACV_2025_paper.html', arXiv: 'https://arxiv.org/abs/2411.07167'},
+    links: {Paper: 'https://openaccess.thecvf.com/content/WACV2025/html/Dang_Cascaded_Dual_Vision_Transformer_for_Accurate_Facial_Landmark_Detection_WACV_2025_paper.html', Code: 'https://github.com/Human3DAIGC/AccurateFacialLandmarkDetection'},
     scholarId: 'd1gkVwhDpl0C'
   },
   {
@@ -60,7 +60,7 @@ export const papers = [
     image: 'texpro.webp', imageAlt: 'TexPro text-guided material generation and relighting examples',
     keywords: ['Text-to-3D', 'PBR Materials', 'Procedural Modeling', 'AIGC'],
     abstract: 'TexPro turns text descriptions into physically based materials for existing 3D meshes. It combines generated reference views, differentiable procedural materials, and material reasoning to create editable texture maps that respond to changes in lighting.',
-    links: {Paper: 'https://www.sciopen.com/article/10.26599/CVM.2025.9450489', arXiv: 'https://arxiv.org/abs/2410.15891'},
+    links: {Paper: 'https://ieeexplore.ieee.org/document/11145197', arXiv: 'https://arxiv.org/abs/2410.15891'},
     scholarId: '9yKSN-GCB0IC'
   },
   {
@@ -80,7 +80,7 @@ export const papers = [
     image: 'momanifold.png', imageAlt: 'MoManifold human motion sequence with reconstructed mesh overlays and close-up comparisons of leg poses',
     keywords: ['3D Human Motion', 'Motion Priors', 'Neural Distance Fields'],
     abstract: 'MoManifold learns a continuous measure of human motion plausibility from joint acceleration. Its neural distance fields provide an optimization signal for cleaning motion capture, recovering partially observed movements, reducing jitter, and refining motion transitions.',
-    links: {Paper: 'https://bmvc2024.org/proceedings/108/', arXiv: 'https://arxiv.org/abs/2409.00736'},
+    links: {Paper: 'https://bmvc2024.org/proceedings/108/'},
     scholarId: 'UeHWp8X0CEIC'
   }
 ];
