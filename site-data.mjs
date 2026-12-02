@@ -67,7 +67,7 @@ export const papers = [
     id: 'g2s-indoor', year: 2025, venue: 'PRCV', ccf: 'C', core: null,
     title: 'G²S-Indoor: Towards Generalizable Gaussian Splatting for Indoor Scene Reconstruction',
     authors: 'Ru Zhang, Jiarui Hu, Zesong Yang, Ziqiang Dang, Liyuan Cui, Zhaopeng Cui',
-    image: 'g2s-indoor.svg', imageAlt: 'Conceptual illustration of an indoor scene represented by 3D Gaussians',
+    image: 'g2s-indoor.png', imageAlt: 'G²S-Indoor pipeline with MVS-guided sparse voxel allocation, local feature volumes, a Gaussian decoder, and incremental fusion',
     keywords: ['Indoor Reconstruction', '3D Gaussian Splatting', 'Generalization'],
     abstract: 'G²S-Indoor reconstructs indoor environments using a feed-forward Gaussian representation. A structured feature volume learned across scenes supports rapid reconstruction and novel-view rendering, reducing reliance on optimization for each individual environment.',
     links: {Paper: 'https://link.springer.com/chapter/10.1007/978-981-95-5737-0_28'},
