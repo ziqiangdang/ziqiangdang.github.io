@@ -47,7 +47,7 @@ export const papers = [
     id: 'cdvit', year: 2025, venue: 'WACV', ccf: null, core: 'A',
     title: 'Cascaded Dual Vision Transformer for Accurate Facial Landmark Detection',
     authors: 'Ziqiang Dang*, Jianfang Li*, Lin Liu',
-    image: 'cdvit.webp', imageAlt: 'Facial landmark detection examples from the Cascaded Dual Vision Transformer paper',
+    image: 'cdvit.png', imageAlt: 'Cascaded Dual Vision Transformer architecture with long skip connections and spatial-split and channel-split attention',
     keywords: ['Facial Landmarks', 'Vision Transformers', 'Geometric Modeling'],
     abstract: 'This facial landmark detector combines spatial attention with channel attention to capture the geometric relationships between facial points. Long skip connections deliver low-level image information to successive prediction blocks, improving localization across the WFLW, COFW, and 300W benchmarks.',
     links: {Paper: 'https://openaccess.thecvf.com/content/WACV2025/html/Dang_Cascaded_Dual_Vision_Transformer_for_Accurate_Facial_Landmark_Detection_WACV_2025_paper.html', arXiv: 'https://arxiv.org/abs/2411.07167'},
