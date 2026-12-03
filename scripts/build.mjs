@@ -67,7 +67,7 @@ const html=`<!doctype html>
         <div class="publication-list">${papers.map(article).join('\n')}</div>
       </section>
       <section class="experience section" id="experience" aria-labelledby="experience-title"><h2 id="experience-title">Experience</h2><div class="experience-list">${experiences.map(e=>`<article class="experience-row"><div class="experience-logo ${e.logoClass}">${e.logo?`<img src="assets/logos/${e.logo}" alt="${esc(e.organization)} logo" loading="lazy" width="140" height="80">`:`<span class="qilin-wordmark" lang="zh-CN">${e.wordmark}<small>QILIN INVESTMENT</small></span>`}</div><div class="experience-content"><h3>${esc(e.organization)}${e.current?'<span class="current">Current</span>':''}</h3><p class="experience-role">${esc(e.role)}</p>${e.advisor?`<p class="advisor">Advisor: ${e.advisorUrl?ext(e.advisorUrl,esc(e.advisor)):esc(e.advisor)}</p>`:''}<p class="experience-date">${esc(e.date)}</p></div></article>`).join('\n')}</div></section>
-      <section class="awards section" id="awards" aria-labelledby="awards-title"><h2 id="awards-title">Awards</h2><!-- Provisional awards retained from reference 1 by explicit request. --><ul class="award-list">${awards.map(a=>`<li><span>${esc(a.name)}</span><time>${a.year}</time></li>`).join('')}</ul></section>
+      <section class="awards section" id="awards" aria-labelledby="awards-title"><h2 id="awards-title">Awards</h2><ul class="award-list">${awards.map(a=>`<li><span>${esc(a.name)}</span><time>${esc(a.year)}</time></li>`).join('')}</ul></section>
     </main>
     <footer><span>© ${new Date().getUTCFullYear()} Ziqiang Dang</span><span>Design inspired by ${ext('https://yzszy.github.io/','Zesong Yang')} & ${ext('https://y-u-a-n-l-i.github.io/','Yuan Li')}</span></footer>
   </div>

@@ -1,9 +1,10 @@
 // Edit this file, then run: node scripts/build.mjs
-// Bio and awards are provisional content from reference homepage 1, as requested.
+// Biography is provisional content from reference homepage 1, as requested.
+// Contact email and awards use the user's own information.
 export const profile = {
   name: 'Ziqiang Dang',
   chineseName: '党自强',
-  email: 'ZiqDangQaO@gmail.com',
+  email: 'ZiqDangQaQ@gmail.com',
   scholar: 'https://scholar.google.com/citations?user=SsN-risAAAAJ&hl=en',
   interests: ['GUI Agent', 'MLLM', '3D Vision', 'Computer Graphics', 'AIGC'],
   biography: [
@@ -99,6 +100,7 @@ export const experiences = [
 ];
 
 export const awards = [
-  {name:'Best Graduation Thesis, Southeast University',year:'2023'},
-  {name:'National Scholarship, Southeast University',year:'2021'}
+  {name:'Chiang Chen Scholarship, Zhejiang University',year:'2023, 2024'},
+  {name:'AEON Scholarship, Wuhan University',year:'2020'},
+  {name:'National Scholarship, Wuhan University',year:'2019'}
 ];

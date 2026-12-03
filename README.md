@@ -30,11 +30,12 @@ node scripts/serve.mjs
 - 经历采用参考主页 2 的机构标志加详细信息的逐行布局，共 7 段，按开始日期倒序排列。
 - 背景对应参考主页 2 的径向渐变方式，改成极浅蓝色；默认浅色，可手动切换深色并记忆选择。
 - Google Scholar 共 9 条记录，排除用户指定的 SparkUI-Parser 和 Difficulty-Aware Reasoning 后，保留 7 篇。
-- 简介正文和两项 Awards 按要求暂时使用参考主页 1 的内容。简介以英文重新表述，事实仍来自原参考，**不是党自强的正式履历**；发布到公开学术主页前应替换。研究关键词已更新为 GUI Agent、MLLM、3D Vision、Computer Graphics、AIGC。
+- 简介正文按要求暂时使用参考主页 1 的内容。简介以英文重新表述，事实仍来自原参考，**不是党自强的正式履历**；发布到公开学术主页前应替换。研究关键词已更新为 GUI Agent、MLLM、3D Vision、Computer Graphics、AIGC。
+- Awards 使用用户提供的信息：Chiang Chen Scholarship, Zhejiang University（2023、2024）；AEON Scholarship, Wuhan University（2020）；National Scholarship, Wuhan University（2019）。三项使用相同的普通文字样式。
 - 浙江大学经历结束时间已更新为 2025 年 6 月。
 - 已移除左上角 ZD. 标志和 About venue rankings 说明。
 - 头像使用 ZD 字母占位，没有使用参考主页作者的照片。后续可替换 `scripts/build.mjs` 中 `.portrait` 为自己的图片。
-- 邮箱来自 M²-Miner 作者项目页及论文中的公开通讯信息。
+- 联系邮箱已按用户要求设为 `ZiqDangQaQ@gmail.com`。
 - Qilin Investment 是“启林投资”的暂用英文译名，文字标志不是该机构的官方 logo。
 - ICLR 2026、WACV 2025、PRCV 2025 和 BMVC 2024 的缩略图使用用户提供的图片；其余论文图片来自论文或作者项目页。
 
