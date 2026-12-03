@@ -4,6 +4,7 @@
 export const profile = {
   name: 'Ziqiang Dang',
   chineseName: '党自强',
+  photo: 'assets/profile.jpg',
   email: 'ZiqDangQaQ@gmail.com',
   scholar: 'https://scholar.google.com/citations?user=SsN-risAAAAJ&hl=en',
   interests: ['GUI Agent', 'MLLM', '3D Vision', 'Computer Graphics', 'AIGC'],
@@ -91,8 +92,8 @@ export const papers = [
 
 export const experiences = [
   {organization:'Ant Group',role:'Algorithm Engineer',date:'Jul. 2025 – Present',logo:'ant.png',logoClass:'ant',current:true},
-  {organization:'Qilin Investment',role:'Quantitative Researcher',date:'Mar. 2025 – Jun. 2025',wordmark:'启林投资',logoClass:'qilin'},
-  {organization:'Tongyi Lab, Alibaba Group',role:'Research Intern',advisor:'Jianfang Li',date:'Aug. 2024 – Feb. 2025',logo:'alibaba.svg',logoClass:'alibaba'},
+  {organization:'Qilin Investment',role:'Quantitative Researcher',date:'Mar. 2025 – Jun. 2025',logo:'qilin.jpg',logoClass:'qilin'},
+  {organization:'Tongyi Lab, Alibaba Group',role:'Research Intern',advisor:'Jianfang Li',date:'Aug. 2024 – Feb. 2025',logo:'tongyi.png',logoClass:'tongyi'},
   {organization:'Baidu',role:'Algorithm Engineer',date:'Apr. 2024 – Jul. 2024',logo:'baidu.png',logoClass:'baidu'},
   {organization:'OPPO',role:'Research Intern',advisor:'Lei Wang',date:'May 2023 – Aug. 2023',logo:'oppo.svg',logoClass:'oppo'},
   {organization:'Zhejiang University',role:'Master’s Student · State Key Laboratory of CAD&CG',advisor:'Prof. Zhaopeng Cui',advisorUrl:'https://zhpcui.github.io/',date:'Sep. 2022 – Jun. 2025',logo:'zju.jpg',logoClass:'university university--zju'},

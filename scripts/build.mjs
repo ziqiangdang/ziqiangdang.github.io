@@ -59,8 +59,7 @@ const html=`<!doctype html>
     <main>
       <section class="about" id="about" aria-labelledby="name">
         <div class="about__side">
-          <!-- Replace this monogram with your own portrait when available. -->
-          <div class="portrait" role="img" aria-label="Ziqiang Dang initials"><span>ZD<span class="portrait__period">.</span></span><span class="portrait__cn" lang="zh-CN">自强不息</span></div>
+          <img class="portrait" src="${esc(profile.photo)}" alt="${esc(profile.name)} (${esc(profile.chineseName)})" width="188" height="188">
           <div class="socials"><a href="mailto:${profile.email}" aria-label="Email Ziqiang Dang" title="${profile.email}">${icon('mail')}</a>${ext(profile.scholar,icon('scholar'),'scholar-link')}<button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" title="Switch theme">${icon('moon','moon')}${icon('sun','sun')}</button></div>
         </div>
         <div class="about__content"><h1 id="name">${profile.name} <span lang="zh-CN">${profile.chineseName}</span></h1>

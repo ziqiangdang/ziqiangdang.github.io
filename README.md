@@ -34,9 +34,9 @@ node scripts/serve.mjs
 - Awards 使用用户提供的信息：Chiang Chen Scholarship, Zhejiang University（2023、2024）；AEON Scholarship, Wuhan University（2020）；National Scholarship, Wuhan University（2019）。三项使用相同的普通文字样式。
 - 浙江大学经历结束时间已更新为 2025 年 6 月。
 - 已移除左上角 ZD. 标志和 About venue rankings 说明。
-- 头像使用 ZD 字母占位，没有使用参考主页作者的照片。后续可替换 `scripts/build.mjs` 中 `.portrait` 为自己的图片。
+- 头像使用用户提供的党自强照片，原图保存在 `dist/assets/profile.jpg`，通过 CSS 圆形显示并使人物居中；`site-data.mjs` 的 `profile.photo` 可更换图片地址。
 - 联系邮箱已按用户要求设为 `ZiqDangQaQ@gmail.com`。
-- Qilin Investment 是“启林投资”的暂用英文译名，文字标志不是该机构的官方 logo。
+- 通义实验室和启林投资使用用户提供的图标，保存在 `dist/assets/logos/tongyi.png` 和 `dist/assets/logos/qilin.jpg`。两者在桌面端为 74×74 px，手机端为 63×63 px。Qilin Investment 是“启林投资”的暂用英文译名。
 - ICLR 2026、WACV 2025、PRCV 2025 和 BMVC 2024 的缩略图使用用户提供的图片；其余论文图片来自论文或作者项目页。
 
 ## 论文和排名来源
