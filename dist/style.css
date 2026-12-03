@@ -19,7 +19,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .skip-link:focus{top:10px}
 .about{display:grid;grid-template-columns:196px 1fr;gap:42px;padding:50px 0 0;align-items:center;scroll-margin-top:20px}
 .about__side{align-self:center}
-.portrait{width:188px;height:188px;margin:0 auto;display:block;object-fit:cover;object-position:left center;border-radius:50%;background:var(--portrait);border:1px solid var(--tag-line);box-shadow:0 8px 28px #1a5b9910;user-select:none}
+.portrait{width:188px;height:188px;margin:0 auto;display:block;object-fit:cover;object-position:20% center;border-radius:50%;background:var(--portrait);border:1px solid var(--tag-line);box-shadow:0 8px 28px #1a5b9910;user-select:none}
 .socials{display:flex;align-items:center;justify-content:center;gap:19px;margin-top:22px}
 .socials>a,.theme-toggle{width:30px;height:32px;display:flex;align-items:center;justify-content:center;color:var(--muted)}
 .socials>a:hover{color:var(--accent)}
