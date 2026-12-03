@@ -19,6 +19,12 @@ const icons={
 };
 const icon=(name,cls='')=>`<svg class="icon ${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icons[name]}</svg>`;
 const rank=(system,value)=>value?`<span class="rank ${value==='A*'||value==='A'?'rank--high':''} ${value==='N/A'?'rank--neutral':''}" ${value==='N/A'?'title="CORE conference rankings do not apply to journal articles"':''}>${system} <b>${value}</b></span>`:'';
+const experienceLogo=e=>{
+  if(!e.logo)return `<span class="qilin-wordmark" lang="zh-CN">${esc(e.wordmark)}<small>QILIN INVESTMENT</small></span>`;
+  const university=e.logoClass.split(' ').includes('university');
+  const img=`<img src="assets/logos/${e.logo}" alt="${esc(e.organization)} logo" loading="lazy" width="${university?74:140}" height="${university?74:80}">`;
+  return university?`<span class="university-emblem">${img}</span>`:img;
+};
 const article=p=>`<article class="publication" id="pub-${p.id}">
   <a class="publication__media" href="${esc(p.links.Paper)}" target="_blank" rel="noopener noreferrer" aria-label="Read ${esc(p.title)}"><img src="assets/papers/${p.image}" alt="${esc(p.imageAlt)}" width="600" height="360" loading="lazy"></a>
   <div class="publication__body">
@@ -66,10 +72,10 @@ const html=`<!doctype html>
       <section class="publications section" id="publications" aria-labelledby="publications-title"><h2 id="publications-title">Selected Publications</h2><p class="section-note">See ${ext(profile.scholar,'Google Scholar')} for the full publication list. <span class="contribution">* Equal contribution · † Corresponding author</span></p>
         <div class="publication-list">${papers.map(article).join('\n')}</div>
       </section>
-      <section class="experience section" id="experience" aria-labelledby="experience-title"><h2 id="experience-title">Experience</h2><div class="experience-list">${experiences.map(e=>`<article class="experience-row"><div class="experience-logo ${e.logoClass}">${e.logo?`<img src="assets/logos/${e.logo}" alt="${esc(e.organization)} logo" loading="lazy" width="140" height="80">`:`<span class="qilin-wordmark" lang="zh-CN">${e.wordmark}<small>QILIN INVESTMENT</small></span>`}</div><div class="experience-content"><h3>${esc(e.organization)}${e.current?'<span class="current">Current</span>':''}</h3><p class="experience-role">${esc(e.role)}</p>${e.advisor?`<p class="advisor">Advisor: ${e.advisorUrl?ext(e.advisorUrl,esc(e.advisor)):esc(e.advisor)}</p>`:''}<p class="experience-date">${esc(e.date)}</p></div></article>`).join('\n')}</div></section>
+      <section class="experience section" id="experience" aria-labelledby="experience-title"><h2 id="experience-title">Experience</h2><div class="experience-list">${experiences.map(e=>`<article class="experience-row"><div class="experience-logo ${e.logoClass}">${experienceLogo(e)}</div><div class="experience-content"><h3>${esc(e.organization)}${e.current?'<span class="current">Current</span>':''}</h3><p class="experience-role">${esc(e.role)}</p>${e.advisor?`<p class="advisor">Advisor: ${e.advisorUrl?ext(e.advisorUrl,esc(e.advisor)):esc(e.advisor)}</p>`:''}<p class="experience-date">${esc(e.date)}</p></div></article>`).join('\n')}</div></section>
       <section class="awards section" id="awards" aria-labelledby="awards-title"><h2 id="awards-title">Awards</h2><ul class="award-list">${awards.map(a=>`<li><span>${esc(a.name)}</span><time>${esc(a.year)}</time></li>`).join('')}</ul></section>
     </main>
-    <footer><span>© ${new Date().getUTCFullYear()} Ziqiang Dang</span><span>Design inspired by ${ext('https://yzszy.github.io/','Zesong Yang')} & ${ext('https://y-u-a-n-l-i.github.io/','Yuan Li')}</span></footer>
+    <footer><span>© ${new Date().getUTCFullYear()} Ziqiang Dang</span></footer>
   </div>
 </body>
 </html>`;

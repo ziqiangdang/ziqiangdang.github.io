@@ -95,4 +95,6 @@ BMVC 的标签顺序为 CORE A、TH-CPL B、CCF C；CVMJ 的标签顺序为 CCF 
 
 浏览器验证涵盖 320、390、768、1024、1440 像素宽度，以及图片加载、论文数量、排除项、作者高亮、排名标签、摘要展开、导航、主题持久化和横向溢出。验证报告和截图保存在本地 `verification/`，不随网页部署。
 
-参考设计：[Zesong Yang](https://yzszy.github.io/) · [Yuan Li](https://y-u-a-n-l-i.github.io/)。网页底部保留设计来源链接；论文图片版权属于相应作者。
+浙江大学和武汉大学的校徽使用用户提供的 JPG 原图，通过统一圆形容器和留白缩放补偿使徽章视觉大小一致：桌面容器为 74×74 px，手机端为 63×63 px。校徽保留原有颜色。
+
+参考设计：[Zesong Yang](https://yzszy.github.io/) · [Yuan Li](https://y-u-a-n-l-i.github.io/)。按用户要求，网页底部已移除设计来源文字，参考链接保留在本说明中；论文图片版权属于相应作者。

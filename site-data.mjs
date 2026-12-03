@@ -95,8 +95,8 @@ export const experiences = [
   {organization:'Tongyi Lab, Alibaba Group',role:'Research Intern',advisor:'Jianfang Li',date:'Aug. 2024 – Feb. 2025',logo:'alibaba.svg',logoClass:'alibaba'},
   {organization:'Baidu',role:'Algorithm Engineer',date:'Apr. 2024 – Jul. 2024',logo:'baidu.png',logoClass:'baidu'},
   {organization:'OPPO',role:'Research Intern',advisor:'Lei Wang',date:'May 2023 – Aug. 2023',logo:'oppo.svg',logoClass:'oppo'},
-  {organization:'Zhejiang University',role:'Master’s Student · State Key Laboratory of CAD&CG',advisor:'Prof. Zhaopeng Cui',advisorUrl:'https://zhpcui.github.io/',date:'Sep. 2022 – Jun. 2025',logo:'zju.png',logoClass:'university'},
-  {organization:'Wuhan University',role:'Undergraduate Student · School of Computer Science',date:'Aug. 2018 – Jun. 2022',logo:'whu.png',logoClass:'whu'}
+  {organization:'Zhejiang University',role:'Master’s Student · State Key Laboratory of CAD&CG',advisor:'Prof. Zhaopeng Cui',advisorUrl:'https://zhpcui.github.io/',date:'Sep. 2022 – Jun. 2025',logo:'zju.jpg',logoClass:'university university--zju'},
+  {organization:'Wuhan University',role:'Undergraduate Student · School of Computer Science',date:'Aug. 2018 – Jun. 2022',logo:'whu.jpg',logoClass:'university university--whu'}
 ];
 
 export const awards = [
