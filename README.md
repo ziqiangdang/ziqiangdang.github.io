@@ -87,7 +87,20 @@ BMVC 的标签顺序为 CORE A、TH-CPL B、CCF C；CVMJ 的标签顺序为 CCF 
 
 ## 部署
 
-将 `dist/` 的内容放到任何静态托管服务即可。对于 GitHub Pages，把 `dist/` 内文件放入 Pages 配置的发布目录，或通过 Actions 将 `dist/` 作为 artifact 发布；无需服务端。`dist/.nojekyll` 用于跳过 Jekyll。
+将 `dist/` 的内容放到任何静态托管服务即可，无需服务端。
+
+### GitHub Pages
+
+本项目已包含 `.github/workflows/deploy-pages.yml`。提交到 `main` 后，工作流使用 Node.js 24 生成主页，并且只发布 `dist/` 内的网页与资源。
+
+若使用目标网址 `https://ziqiangdang.github.io/`：
+
+1. 仓库所有者必须是用户名或组织名为 `ziqiangdang` 的账号。可以在现有个人账号下创建同名组织，名称是否可用以 GitHub 的检查结果为准。
+2. 在该所有者下创建公开仓库 `ziqiangdang.github.io`，将本项目源代码上传到仓库的 `main` 分支，包含 `.github/` 目录。
+3. 打开仓库的 **Settings → Pages**，将 **Build and deployment → Source** 设置为 **GitHub Actions**。
+4. 在 **Actions** 中等待 **Deploy homepage to GitHub Pages** 成功。若首次上传早于启用 Pages，可手动运行该工作流。
+
+以后修改 `site-data.mjs`、样式或图片后，提交到 `main` 即可自动更新网站。`dist/.nojekyll` 同时保留，便于使用其他静态托管方式。
 
 `.openai/hosting.json` 是此次 Sites 私人预览的发布配置，与 GitHub Pages 部署互相独立。源代码内不包含部署凭证。
 
