@@ -1,6 +1,5 @@
 // Edit this file, then run: node scripts/build.mjs
-// Biography is provisional content from reference homepage 1, as requested.
-// Contact email and awards use the user's own information.
+// Biography, contact email and awards use the user's own information.
 export const profile = {
   name: 'Ziqiang Dang',
   chineseName: '党自强',
@@ -9,8 +8,9 @@ export const profile = {
   scholar: 'https://scholar.google.com/citations?user=SsN-risAAAAJ&hl=en',
   interests: ['GUI Agent', 'MLLM', '3D Vision', 'Computer Graphics', 'AIGC'],
   biography: [
-    `I am pursuing a Ph.D. in my third year at Zhejiang University’s State Key Laboratory of CAD&CG. Within the <a href="https://github.com/zju3dv">ZJU3DV group</a>, my advisor is <a href="https://zhpcui.github.io/">Prof. Zhaopeng Cui</a>. Alongside my doctoral studies, I conduct research at Tencent’s LightSpeed Studios through its Project Up Program, collaborating with <a href="https://chenweikai.github.io/">Dr. Weikai Chen</a>. I completed my undergraduate studies at Southeast University between September 2019 and June 2023.`,
-    `My work explores reconstructing 3D environments for simulation, animating physical behavior, and generating content with 3D control. I welcome opportunities to collaborate—please get in touch!`
+    `I am a researcher and algorithm engineer at <a href="https://www.antgroup.com/en" target="_blank" rel="noopener noreferrer">Ant Group</a>, where I work on post-training for GUI agents.`,
+    `I obtained my master's degree from the <a href="https://www.github.com/zju3dv" target="_blank" rel="noopener noreferrer">ZJU3DV group</a> of State Key Lab of CAD&amp;CG, Zhejiang University in 2025, advised by <a href="https://zhpcui.github.io/" target="_blank" rel="noopener noreferrer">Prof. Zhaopeng Cui</a>. Before that, I received my bachelor's degree from the School of Computer Science at Wuhan University in 2022. During my master's studies, my research focused on 3D vision, computer graphics, and AI-generated content (AIGC).`,
+    `My current research interests center on post-training multimodal agents, particularly GUI agents, and learning through interaction with environments. More broadly, I am interested in building agents that can perceive their environments and translate perception into action, in both embodied and non-embodied settings. I strongly believe that artificial general intelligence (AGI) and general-purpose robotic systems capable of real-time interaction will become a reality within the next decade.`
   ]
 };
 

@@ -63,7 +63,6 @@ const html=`<!doctype html>
           <div class="socials"><a href="mailto:${profile.email}" aria-label="Email Ziqiang Dang" title="${profile.email}">${icon('mail')}</a>${ext(profile.scholar,icon('scholar'),'scholar-link')}<button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" title="Switch theme">${icon('moon','moon')}${icon('sun','sun')}</button></div>
         </div>
         <div class="about__content"><h1 id="name">${profile.name} <span lang="zh-CN">${profile.chineseName}</span></h1>
-          <!-- Provisional biography retained from reference 1 by explicit request. -->
           ${profile.biography.map(p=>`<p>${p}</p>`).join('\n')}
           <ul class="interests" aria-label="Research interests">${profile.interests.map(i=>`<li>${esc(i)}</li>`).join('')}</ul>
         </div>

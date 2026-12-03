@@ -30,7 +30,7 @@ node scripts/serve.mjs
 - 经历采用参考主页 2 的机构标志加详细信息的逐行布局，共 7 段，按开始日期倒序排列。
 - 背景对应参考主页 2 的径向渐变方式，改成极浅蓝色；默认浅色，可手动切换深色并记忆选择。
 - Google Scholar 共 9 条记录，排除用户指定的 SparkUI-Parser 和 Difficulty-Aware Reasoning 后，保留 7 篇。
-- 简介正文按要求暂时使用参考主页 1 的内容。简介以英文重新表述，事实仍来自原参考，**不是党自强的正式履历**；发布到公开学术主页前应替换。研究关键词已更新为 GUI Agent、MLLM、3D Vision、Computer Graphics、AIGC。
+- 简介正文已替换为用户确认的英文介绍：Ant Group 的 researcher and algorithm engineer；2025 年获得浙江大学硕士学位，导师为崔兆鹏教授；2022 年获得武汉大学计算机学院本科学位。研究经历和兴趣使用用户提供的表述，包含 3D vision、computer graphics、AIGC、多模态 GUI agents 的后训练与环境交互，以及对 AGI 和通用机器人的个人愿景。Ant Group、ZJU3DV group 和 Prof. Zhaopeng Cui 均附用户指定的链接。研究关键词保持为 GUI Agent、MLLM、3D Vision、Computer Graphics、AIGC。
 - Awards 使用用户提供的信息：Chiang Chen Scholarship, Zhejiang University（2023、2024）；AEON Scholarship, Wuhan University（2020）；National Scholarship, Wuhan University（2019）。三项使用相同的普通文字样式。
 - 浙江大学经历结束时间已更新为 2025 年 6 月。
 - 已移除左上角 ZD. 标志和 About venue rankings 说明。
