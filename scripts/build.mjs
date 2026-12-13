@@ -33,7 +33,10 @@ const article=p=>`<article class="publication" id="pub-${p.id}">
     <h3>${ext(p.links.Paper,esc(p.title))}</h3>
     <p class="authors">${author(p.authors)}</p>
     <ul class="keywords" aria-label="Paper topics">${p.keywords.map(k=>`<li>${esc(k)}</li>`).join('')}</ul>
-    <div class="paper-actions"><details class="abstract"><summary class="pill">Abstract ${icon('chevron')}</summary><p>${esc(p.abstract)}</p></details><div class="resource-links">${Object.entries(p.links).map(([label,url])=>ext(url,label,'pill')).join('')}</div></div>
+    <div class="paper-actions">${p.abstract ? `
+      <details class="abstract"><summary class="pill">Abstract ${icon('chevron')}</summary><p>${esc(p.abstract)}</p></details>` : ''}
+      <div class="resource-links">${Object.entries(p.links).map(([label,url])=>ext(url,label,'pill')).join('')}</div>
+    </div>
   </div>
 </article>`;
 const html=`<!doctype html>
