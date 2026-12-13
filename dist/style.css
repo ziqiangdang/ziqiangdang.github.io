@@ -65,7 +65,7 @@ h2{font-size:1.45rem;font-weight:400;letter-spacing:-.2px;line-height:1.4;margin
 .abstract summary::-webkit-details-marker{display:none}
 .abstract summary .icon{width:13px;height:13px;transition:transform .15s}
 .abstract[open] summary .icon{transform:rotate(180deg)}
-.abstract p{margin:7px 0 0;padding:13px 15px;background:var(--tag-bg);border-left:2px solid var(--tag-line);font-size:.875rem;color:var(--muted);line-height:1.75;border-radius:0 5px 5px 0}
+.abstract p{margin:7px 0 0;padding:13px 15px;background:var(--tag-bg);border-left:2px solid var(--tag-line);font-size:.875rem;color:var(--muted);line-height:1.75;border-radius:0 5px 5px 0;white-space:pre-line}
 .experience-list{padding-top:8px}
 .experience-row{display:grid;grid-template-columns:162px minmax(0,1fr);gap:33px;align-items:center;padding:24px 0}
 .experience-row+.experience-row{border-top:1px solid color-mix(in srgb,var(--line) 58%,transparent)}

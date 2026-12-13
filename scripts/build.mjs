@@ -7,7 +7,8 @@ const author=s=>s.split(',').map(entry=>{
   const text=entry.trim();
   const markers=text.match(/[*†]+$/)?.[0]||'';
   const name=text.slice(0,text.length-markers.length);
-  const label=name==='Ziqiang Dang'?`<strong>${esc(name)}</strong>`:esc(name);
+  const isProfileAuthor = name === profile.name || name === 'Dang Ziqiang';
+  const label = isProfileAuthor ? `<strong>${esc(name)}</strong>` : esc(name);
   return label+[...markers].map(mark=>`<sup class="author-mark" title="${mark==='*'?'Equal contribution':'Corresponding author'}">${mark}</sup>`).join('');
 }).join(', ');
 const icons={
@@ -28,7 +29,7 @@ const experienceLogo=e=>{
 const article=p=>`<article class="publication" id="pub-${p.id}">
   <a class="publication__media" href="${esc(p.links.Paper)}" target="_blank" rel="noopener noreferrer" aria-label="Read ${esc(p.title)}"><img src="assets/papers/${p.image}" alt="${esc(p.imageAlt)}" width="600" height="360" loading="lazy"></a>
   <div class="publication__body">
-    <div class="publication__meta"><span class="venue">${p.venue} ${p.year}</span>${rank('CORE',p.core)}${rank('TH-CPL',p.thcpl)}${rank('CCF',p.ccf)}${rank('SCI',p.sci)}</div>
+    <div class="publication__meta"><span class="venue">${esc(p.venue)} ${p.year}</span>${rank('CORE',p.core)}${rank('TH-CPL',p.thcpl)}${rank('CCF',p.ccf)}${rank('SCI',p.sci)}${p.indexing ? `<span class="rank">${esc(p.indexing)}</span>` : ''}</div>
     <h3>${ext(p.links.Paper,esc(p.title))}</h3>
     <p class="authors">${author(p.authors)}</p>
     <ul class="keywords" aria-label="Paper topics">${p.keywords.map(k=>`<li>${esc(k)}</li>`).join('')}</ul>
