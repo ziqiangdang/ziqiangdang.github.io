@@ -91,11 +91,14 @@ export const papers = [
   {
     id: 'aigc-fake-information', year: 2024, venue: 'Journal of Zhejiang University', indexing: 'CSSCI',
     title: 'Manufacture and Dissemination of Fake Information vs. Protection of National Security and People’s Rights and Interests in the AIGC Era',
-    authors: 'Lu Jianping, Dang Ziqiang†',
+    authors: 'Jianping Lu, Ziqiang Dang†',
     image: 'aigc-fake-information.png',
     imageAlt: 'Chart comparing app adoption times alongside an AI-generated illustration of musicians in a forest',
     keywords: ['AIGC', 'ChatGPT', 'deepfake', 'national security', 'people’s interest'],
-    links: {Paper: 'https://www.zjujournals.com/soc/CN/abstract/abstract133577.shtml'}
+    links: {
+      Paper: 'https://www.zjujournals.com/soc/CN/abstract/abstract133577.shtml',
+      CNKI: 'https://kns.cnki.net/kcms2/article/abstract?v=K8FEFNh7C13I2gn8KKxO0E3TtxM92msskoukqGTsqT4z73CbTM19lq18Rjus1L1_m6T_1hjVCGaodq-KnSPqQxI7H1JNjUVk6Gecs2ZzbzV9PsMC1im66yOvlyCMxRpLGMKaJTuX5LeDAKXfAd9eOmo9OhkPaDNJ-wa7WXPK0Cf69QRUtZecZA=='
+    }
   }
 ];
 
